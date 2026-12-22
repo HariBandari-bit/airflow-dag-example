@@ -1,4 +1,4 @@
 # Airflow DAG Example
-Learning project by Hari Bandari, Data Engineer.
+Data engineering project by Hari Bandari, Data Engineer with experience in Python and SQL.
 A simple Airflow DAG: extract -> transform -> load, scheduled daily.
-Skills: Apache Airflow, DAG, tasks, scheduling, orchestration basics. Currently learning Airflow.
+Skills: Apache Airflow, DAG, tasks, scheduling, orchestration basics. Airflow orchestration example.
